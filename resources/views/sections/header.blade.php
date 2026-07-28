@@ -1,6 +1,10 @@
-<header class="banner">
+<header class="banner flex justify-between px-10 items-center">
   <a class="brand" href="{{ home_url('/') }}">
-    {!! $siteName !!}
+    <img
+      src="{{ esc_url($siteLogo) }}"
+      alt="{{ get_bloginfo('name') }}"
+      class="h-20 w-auto"
+    >
   </a>
 
   @if (has_nav_menu('primary_navigation'))

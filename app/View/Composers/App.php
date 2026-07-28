@@ -22,4 +22,9 @@ class App extends Composer
     {
         return get_bloginfo('name', 'display');
     }
+
+    public function siteLogo(): string
+    {
+        return get_option('theme_logo');
+    }
 }

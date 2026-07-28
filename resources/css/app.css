@@ -2,3 +2,9 @@
 @source "../../app/**/*.php";
 @source "../**/*.blade.php";
 @source "../**/*.js";
+
+.nav-primary {
+    ul {
+        @apply flex gap-2;
+    }
+}

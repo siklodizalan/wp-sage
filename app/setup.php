@@ -161,3 +161,5 @@ add_action('widgets_init', function () {
         'id' => 'sidebar-footer',
     ] + $config);
 });
+
+(new \App\Admin\ThemeSettings())->register();
