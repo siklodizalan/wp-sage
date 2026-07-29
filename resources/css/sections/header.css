@@ -1,0 +1,21 @@
+.nav-primary {
+    #menu-main-menu {
+        @apply gap-12
+    }
+
+    li {
+        @apply text-sm;
+    }
+
+    a {
+        @apply text-[#444]
+    }
+
+    .sub-menu {
+        @apply hidden w-[200px] bg-white p-4 drop-shadow rounded;
+    }
+
+    li:hover > .sub-menu {
+        @apply absolute flex flex-col;
+    }
+}

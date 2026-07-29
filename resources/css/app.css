@@ -1,10 +1,14 @@
 @import "tailwindcss" theme(static);
+
+@theme {
+  --color-primary: #7D7EE6;
+}
+
 @source "../../app/**/*.php";
 @source "../**/*.blade.php";
 @source "../**/*.js";
 
-.nav-primary {
-    ul {
-        @apply flex gap-2;
-    }
-}
+@import "base/base.css";
+@import "navigation/navigation.css";
+
+@import "sections/header.css";
